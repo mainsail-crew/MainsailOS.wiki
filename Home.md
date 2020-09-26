@@ -15,9 +15,11 @@ Getting started with MainsailOS
 8. Add the following config options to your printer.cfg
 
 [virtual_sdcard]
+
 path: ~/gcode_files
 
 [pause_resume]
+
 [display_status]
 
 
