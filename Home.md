@@ -14,14 +14,7 @@ Getting started with MainsailOS
 7. Create/place printer.cfg in the ~/klipper_config directory. https://www.klipper3d.org/Installation.html#configuring-klipper
 8. Add the following config options to your printer.cfg
 
-[virtual_sdcard]
-
-path: ~/gcode_files
-
-[pause_resume]
-
-[display_status]
-
+`[include mainsail.cfg]`
 
 9. Add mainsail specific macro to printer config https://github.com/meteyou/mainsail/blob/master/docs/macros.md
 10. Reboot Raspberry Pi
