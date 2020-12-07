@@ -16,5 +16,5 @@ Getting started with MainsailOS
 
 `[include mainsail.cfg]`
 
-9. Add mainsail specific macro to printer config https://github.com/meteyou/mainsail/blob/master/docs/macros.md
+9. Add mainsail specific macro to printer config https://meteyou.github.io/mainsail/necessary-configuration
 10. Reboot Raspberry Pi
